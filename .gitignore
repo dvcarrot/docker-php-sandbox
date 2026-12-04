@@ -1,0 +1,21 @@
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Dependencies
+vendor/
+node_modules/
+bower_components/
+.phpunit.cache/
+
+# Env
+/.env
+
+# Archives
+/www/*.tar.gz
+/www/*.tar.gz.*
+/www/*.enc
+/www/*.sql
+/www/*.sql.zip
