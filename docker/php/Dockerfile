@@ -15,13 +15,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && docker-php-ext-configure gd --with-freetype --with-jpeg --with-webp \
     && docker-php-ext-install -j"$(nproc)" \
         curl \
-        dom \
         exif \
         gd \
         intl \
         mbstring \
         mysqli \
-        opcache \
         pdo_mysql \
         soap \
         sockets \
