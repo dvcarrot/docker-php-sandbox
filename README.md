@@ -1,6 +1,6 @@
 # Локальный PHP стенд
 
-Шаблон запускает nginx, PHP-FPM 8.4 и MySQL 8.0. Используйте его для локальной проверки PHP-приложений.
+Шаблон запускает nginx, PHP-FPM и MySQL 8.0. По умолчанию используется PHP 8.4; версии 8.5 и 8.6 можно выбрать при запуске.
 
 Конфигурация nginx включает URL rewrite для Bitrix через `/bitrix/urlrewrite.php`.
 
@@ -13,6 +13,16 @@
    ```sh
    docker compose up --build -d
    ```
+
+   Для запуска с другой версией PHP передайте `PHP_VERSION`:
+
+   ```sh
+   PHP_VERSION=8.5 docker compose up --build -d
+   # или
+   PHP_VERSION=8.6 docker compose up --build -d
+   ```
+
+   PHP 8.4 остаётся версией по умолчанию. Выбранная версия сохраняется в `.env`, если указать её там.
 
 4. Откройте <http://localhost:8080/>. Приложение может подключаться к базе по адресу `db:3306`:
 
